@@ -95,12 +95,3 @@ npm start
 
 - **`POST /analyze-contract/`**: Takes a file upload (`.txt`, `.pdf`, `.docx`). It extracts text, sanitizes input, and processes it via NLP models. It scores risk factors across 6 major compliance categories (liability, termination, confidentiality, payment terms, intellectual property, indemnity) and returns a fully structured JSON response with AI recommendations.
 - **`GET /health`**: Health check to ensure the backend is responsive.
-
----
-
-## 🤝 Contributing
-Contributions, issues, and feature requests are welcome!
-
----
-
-**Built with ❤️ for Hackmitten 2.0**
