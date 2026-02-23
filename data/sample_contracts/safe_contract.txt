@@ -1,0 +1,33 @@
+PROFESSIONAL SERVICES AGREEMENT
+
+This Agreement is entered into on January 15, 2024, between TechCorp Inc. ("Client") and ConsultPro LLC ("Service Provider").
+
+SCOPE OF WORK:
+Service Provider agrees to provide software development consulting services as detailed in Exhibit A, attached hereto and incorporated by reference.
+
+PAYMENT TERMS:
+Client agrees to pay Service Provider $150 per hour for services rendered. Payment is due within 30 days of invoice receipt.
+
+LIABILITY LIMITATION:
+Service Provider's liability under this Agreement shall be limited to the total amount paid by Client in the twelve (12) months preceding the claim, except in cases of gross negligence or willful misconduct.
+
+CONFIDENTIALITY:
+Both parties agree to maintain confidentiality of proprietary information for a period of three (3) years after termination of this Agreement.
+
+TERMINATION:
+Either party may terminate this Agreement with thirty (30) days written notice. Upon termination, Service Provider shall deliver all work product and return confidential materials.
+
+INTELLECTUAL PROPERTY:
+All work product created under this Agreement shall be owned by Client. Service Provider retains rights to general methodologies and know-how.
+
+DISPUTE RESOLUTION:
+Any disputes shall be resolved through binding arbitration in accordance with the American Arbitration Association rules.
+
+GOVERNING LAW:
+This Agreement shall be governed by the laws of the State of California.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.
+
+TechCorp Inc.                    ConsultPro LLC
+_________________               _________________
+Jane Smith, CEO                 Robert Johnson, Principal

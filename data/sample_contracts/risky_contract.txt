@@ -1,0 +1,35 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is entered into on January 1, 2024, between ABC Corporation ("Company") and John Doe ("Contractor").
+
+1. SERVICES
+The Contractor agrees to provide consulting services as described in Exhibit A attached hereto.
+
+2. PAYMENT TERMS
+Company shall pay Contractor the sum of $50,000 upon execution of this Agreement. Payment is non-refundable under any circumstances. Late payments shall incur interest at 18% per annum.
+
+3. LIABILITY
+Contractor shall have unlimited liability for any and all damages, costs, or expenses arising from or related to the performance or non-performance of services under this Agreement. Contractor agrees to indemnify Company against all claims, damages, and costs.
+
+4. TERMINATION
+This Agreement may be terminated by Company at any time without cause and without notice. Upon termination, Contractor forfeits all rights to payment and must return all materials immediately.
+
+5. CONFIDENTIALITY
+Contractor agrees to maintain the confidentiality of all Company information in perpetuity. This obligation shall survive termination of this Agreement indefinitely.
+
+6. INTELLECTUAL PROPERTY
+All work product, ideas, inventions, and intellectual property created by Contractor shall automatically become the sole property of Company. Contractor assigns all rights, title, and interest to Company and waives all moral rights.
+
+7. DISPUTE RESOLUTION
+Any disputes shall be resolved exclusively in the courts of Company's jurisdiction. Contractor waives all rights to jury trial and class action.
+
+8. FORCE MAJEURE
+Company shall not be liable for delays due to circumstances beyond its control, but Contractor remains fully liable for performance regardless of force majeure events.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.
+
+ABC Corporation
+By: Jane Smith, CEO
+
+John Doe
+Contractor
